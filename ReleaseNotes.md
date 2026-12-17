@@ -2,6 +2,13 @@
 
 # Release Notes
 
+## 1.0.17 (2026-12)
+
+### changed 
+
+- Updated nginx to 1.31.11
+- Added support for mjs files
+
 ## 1.0.16 (2026-11)
 
 ### changed
